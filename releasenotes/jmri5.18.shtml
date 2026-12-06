@@ -93,7 +93,9 @@ that can arise from skipping these versions.
 <h3>New problems with this release</h3>
 
 <ul>
-    <li>None yet</li>
+    <li>On some serial connections (seen with CBUS on a Pi-SPROG 3 Plus),
+        JMRI may log an IOException and briefly reopen the port while quitting. 
+        This is harmless.</li>
 </ul>
 
 
@@ -136,6 +138,11 @@ before installing this release, see above.
         defined any of the signal mast entries to start with 00,
         they will be migrated to be empty fields that no longer 
         produce or consume an event.
+    </li>
+    <li>
+        On some serial connections (seen with CBUS on a Pi-SPROG 3 Plus), 
+        JMRI may log an IOException and briefly reopen the port while quitting. 
+        This is harmless.
     </li>
     <li><span class="since">Since <a href="jmri5.17.5.shtml">JMRI 5.17.5</a></span>
         <strong>Layout Editor: an allocated block no longer automatically

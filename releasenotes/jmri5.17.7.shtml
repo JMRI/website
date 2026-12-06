@@ -22,11 +22,13 @@
       Release Notes for JMRI 5.17.7 release
       </h1>
 
-    <p>Date: MM DD, 2026</p>
-    <p>From: Release Pumpkin</p>
+    <p>Date: December 6, 2026</p>
+    <p>From: Bob Jacobsen</p>
     <p>Subject: Test Release 5.17.7 of JMRI/DecoderPro is available for download.</p>
 
+<!-- 
 <p><b>This is a draft release note only; the download links do not yet work</b></p>
+ -->
 
 <h2>Notes:</h2>
 
@@ -44,16 +46,16 @@ We expect this series to result in the next JMRI  production release in December
 (See the <a href="https://github.com/JMRI/JMRI/milestones?direction=asc&sort=due_date&state=open"><em>tentative</em> release schedule</a>)
 </p>
 
-<!-- 
 <P>We are getting close to the next production release, so we would particularly
 appreciate your testing of this release to make sure it works for you. That way,
 if you find new problems, we can try to fix them before the production release.</P>
- -->
 
+<!-- 
 <p>Some of the changes involved are quite extensive.
 They may require a certain amount of experience before they are working well.
 Therefore, this test release should be considered experimental.
 We would appreciate your feedback on it.</p>
+ -->
 
 <p><b>
 JMRI is now only available under the
@@ -189,34 +191,34 @@ See <a href="#update">instructions above</a>.
 <a id="download" name="download"></a>
 <h2>Download links:</h2>
 
-<!-- 
 <div class="wide">
 <ul>
 <li>OS X / macOS: <a
-	href="https://github.com/JMRI/JMRI/releases/download/v5.15.2/JMRI.5.15.2+Rfe7ff30e7d.dmg">https://github.com/JMRI/JMRI/releases/download/v5.15.2/JMRI.5.15.2+Rfe7ff30e7d.dmg</a><br/>
-  sha256: edc3d8c0cd4b408a3401b650be264c59224846df2b3dc197d184452f3ece8ca6 </li>
+	href="https://github.com/JMRI/JMRI/releases/download/v5.17.7/JMRI.5.17.7+Re05ee1435f.dmg">https://github.com/JMRI/JMRI/releases/download/v5.17.7/JMRI.5.17.7+Re05ee1435f.dmg</a><br/>
+  sha256: e4b3f4c7162a59a43d0a26518b8aa00431e33ba8d5be76a5bfc7c450c36a7248 </li>
 
 <li>Windows: <a
-	href="https://github.com/JMRI/JMRI/releases/download/v5.15.2/JMRI.5.15.2+Rfe7ff30e7d.exe">https://github.com/JMRI/JMRI/releases/download/v5.15.2/JMRI.5.15.2+Rfe7ff30e7d.exe</a><br/>
-   sha256: c813c2688e5a0d23c26675c97ece6c6cf24018e6e0e5bc05b76b0f87fb364dbf</li>
+	href="https://github.com/JMRI/JMRI/releases/download/v5.17.7/JMRI.5.17.7+Re05ee1435f.exe">https://github.com/JMRI/JMRI/releases/download/v5.17.7/JMRI.5.17.7+Re05ee1435f.exe</a><br/>
+   sha256: ca76cc13c3a3f03f856afa0e9dd415f238312ee6a83b8c2d6b02d73f5cb905ea</li>
 
 <li>Linux: <a
-	href="https://github.com/JMRI/JMRI/releases/download/v5.15.2/JMRI.5.15.2+Rfe7ff30e7d.tgz">https://github.com/JMRI/JMRI/releases/download/v5.15.2/JMRI.5.15.2+Rfe7ff30e7d.tgz</a><br/>
-   sha256: d895c57d8d48f25d79c138ba502f8c96e65e9d3d7796d0d83cc77328c30da56b</li>
+	href="https://github.com/JMRI/JMRI/releases/download/v5.17.7/JMRI.5.17.7+Re05ee1435f.tgz">https://github.com/JMRI/JMRI/releases/download/v5.17.7/JMRI.5.17.7+Re05ee1435f.tgz</a><br/>
+   sha256: ae6a2837fe1e44fd32a809e552f57fbb549611c2b4aa43571584d9ddea2b0694</li>
 </ul>
 </div>
 These files are located in the 
 <a href="https://github.com/JMRI/JMRI/releases/tag/v5.17.7">JMRI 5.17.7 GitHub release</a>.
- -->
 
 <!-- 
 <p>A Docker container can be obtained from
    <a href="https://hub.docker.com/r/jsa1987/jmri-docker">https://hub.docker.com/r/jsa1987/jmri-docker</a>.
  -->
 
+<!-- 
 During development leading to the actual release, you can download a 
 <a href="https://jmri.org/packages/">development build installer</a>.
 These are development files, and might not be working at any particular time.</p>
+ -->
 
 <a id="changes" name="changes"></a>
 <h2>Changes since <a href="jmri5.17.6.shtml">Test Release 5.17.6</a>:</h2>
@@ -224,13 +226,12 @@ These are development files, and might not be working at any particular time.</p
 The <a href="https://github.com/JMRI/JMRI/issues?utf8=✓&q=milestone%3A5.17.7+is%3Amerged">full list of included changes</a> is available from our
 <a href="https://github.com/JMRI/JMRI">GitHub code repository</a>.
 
-    <!-- While this release is in development, the     -->
-    <!-- new release note items are kept in            -->
-    <!-- help/en/releasenotes/current-draft-note.shtml -->
-    <!-- in the JMRI/JMRI repository. Please edit      -->
-    <!-- there.  Changes to this file won't be merged. -->
-
-    <!--#include virtual="/help/en/releasenotes/current-draft-note.shtml" -->
+    <h3>OperationsPro</h3>
+        <a id="Operations" name="Operations"></a>
+        <ul>
+            <li>Operations: Fixed an error, from 5.17.5, when an RFID reader saw
+                an ID tag assigned to a car or locomotive.</li>
+        </ul>
 
    <!--#include virtual="/Footer.shtml" -->
   </div><!-- closes #mainContent-->
