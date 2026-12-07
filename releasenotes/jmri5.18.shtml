@@ -119,7 +119,7 @@ we strongly recommend you update to <a href="jmri5.0.shtml">JMRI 5.0</a>
 before installing this release, see above.
 
 <ul>
-    <li><span class="since">Since <a href="jmri5.17.5.shtml">JMRI 5.17.5</a></span>
+    <li><span class="since">Since <a href="jmri5.17.7.shtml">JMRI 5.17.7</a></span>
         <strong>LogixNG formulas: &amp;&amp; and || no longer always
         evaluate both sides.</strong>
         The right-hand side is now skipped when the left-hand side already
@@ -453,20 +453,6 @@ in those is
                     have power on/off problems after CV programming.</li>
                 <li>A LocoNet connection now reconnects if the connection goes down and then comes up again.</li>
                 <li>Add summary panel to SlotMon, and fix up the Layout Reset and Show Idle.</li>
-                <li>The "Make Sensor" and "Make Turnout" buttons in the configuration
-                    panel used to require a non-empty description field to put a
-                    user name on the Sensor/Turnout they'd create. Absent that, they
-                    wouldn't appear. A description is no longer required; if one
-                    is not present, the Sensor or Turnout will be created without
-                    a user name.</li>
-                <li>Updated OpenLCB / LCC Reporters to set the RailCom orientation instead
-                    of direction (WEST/EAST if the appropriate bit is set in
-                    the report).</li>
-                <li>Updated OpenLCB / LCC Reporters to query current occupancy and present
-                    locomotives from layout hardware upon creation and startup, correctly
-                    populating the initial report and collection.</li>
-                <li>Updated the OpenLCB jar library to pick up a fix to the
-                    read/write timeout value calculation.</li>
             </ul>
 
         <h4>MRC</h4>
@@ -497,6 +483,20 @@ in those is
                 <li>Support for the configuration display "checkbox" hint has been added.</li>
                 <li>Added a dialog to draw attention to the error
                     if a firmware update fails.</li>
+                <li>The "Make Sensor" and "Make Turnout" buttons in the configuration
+                    panel used to require a non-empty description field to put a
+                    user name on the Sensor/Turnout they'd create. Absent that, they
+                    wouldn't appear. A description is no longer required; if one
+                    is not present, the Sensor or Turnout will be created without
+                    a user name.</li>
+                <li>Updated OpenLCB / LCC Reporters to set the RailCom orientation instead
+                    of direction (WEST/EAST if the appropriate bit is set in
+                    the report).</li>
+                <li>Updated OpenLCB / LCC Reporters to query current occupancy and present
+                    locomotives from layout hardware upon creation and startup, correctly
+                    populating the initial report and collection.</li>
+                <li>Updated the OpenLCB jar library to pick up a fix to the
+                    read/write timeout value calculation.</li>
                 <li>OpenLCB/LCC Signal Masts can no longer
                     be defined to use the event ID's that start with 00
                     as these values are reserved and not to be used.
@@ -652,7 +652,7 @@ in those is
             <li>Provide "Delete Roster Group Contents" entry in the Settings menu which 
                 lets you delete (i.e. permanently remove) all the entries in a selected Roster Group.</li>
             <li>Fixed a bug which would sometimes show empty tabs when it shouldn't.</li>
-            <li>Added the Speed Profiling tool to the Actions menu.<li>
+            <li>Added the Speed Profiling tool to the Actions menu.</li>
             <li>DecoderPro's locomotive files now track the
                 last-seen state of variable values.  This has
                 no effect right now, but may be useful information
@@ -1438,7 +1438,7 @@ in those is
             <ii>Previously, you had to reload a panel window to pick up
                 any changes to icon graphics settings: background color, font,
                 border color, etc.  The server and panel code has been updated to automatically
-                do that update when any of those parameters change.
+                do that update when any of those parameters change.</li>
             <li>Previously, some colors would display differently on web clients
                 from their appearance on a native JMRI screen.  This was most
                 noticeable with green, light and dark grey, and orange.  JMRI
