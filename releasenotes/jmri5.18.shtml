@@ -93,9 +93,7 @@ that can arise from skipping these versions.
 <h3>New problems with this release</h3>
 
 <ul>
-    <li>On some serial connections (seen with CBUS on a Pi-SPROG 3 Plus),
-        JMRI may log an IOException and briefly reopen the port while quitting. 
-        This is harmless.</li>
+    <li>None yet</li>
 </ul>
 
 
@@ -225,7 +223,7 @@ in those is
             <ul>
                 <li>Console Connection Logging - Default filename now includes connection name.</li>
                 <li>On opening the Console, Logging to File resumes in an empty file if active when the previous console is closed.</li>
-                <li>Unknwon Console CAN Frames now include the hex value of the Frame.</li>
+                <li>Unknown Console CAN Frames now include the hex value of the Frame.</li>
                 <li>Updated CBUS op-code definitions with the new VLCB op-codes so they
                     show up nicely in the CBUS Console.</li>
                 <li>CBUS sensor, turnout and light addresses: an unsigned
@@ -331,9 +329,10 @@ in those is
                     Connection Settings, Send frames. Some CANPi software holds back a
                     frame that arrives while it is still handling the one before, until
                     the next frame arrives, so events sent from JMRI are acted on late,
-                    one or more clicks behind. If that happens with a gateway that worked
-                    with JMRI 5.17.4, set Send frames to Grouped (as JMRI 5.17.4), which
-                    sends frames as 5.17.4 did.</li>
+                    one or more clicks behind. 
+                    If that happens with a gateway that worked with JMRI 5.16, 
+                    set Send frames to Grouped (as JMRI 5.17.4), 
+                    which sends frames as JMRI 5.16 and 5.17.4 did.</li>
             </ul>
 
         <h4>C/MRI</h4>
@@ -575,7 +574,7 @@ in those is
                 <li>Renamed LokPilot 5 Micro Next18 DCC to LokPilot 5 micro Next18 DCC (capitalization) to match ESU.</li>
                 <li>Added LokPilot 5 micro KATO.</li>
                 <li>Reorganized function output definitions for LokSound 5 / LokPilot 5 decoders for easier maintenance. Removed 7500 lines of mostly duplicate xml, replaced with a few hundred lines of xsl.
-                <li>Updated LokPiot 5 / LokSound 5 definitions for new output modes as of firmware version 5.14.183.</li>
+                <li>Updated LokPilot 5 / LokSound 5 definitions for new output modes as of firmware version 5.14.183.</li>
                 <li>Added new Function Key pane that includes icon index and description and settings associated with function keys.</li>
             </ul>
 
@@ -864,8 +863,6 @@ in those is
                 columns that the GUI will display. Note that the fixed width
                 interacts with selection:  If you select a wider fixed width,
                 blank areas will display on either side.</li>
-            <li>A bug introduced in JMRI 5.17.3 would cause display problems with
-                layout editor windows that had been zoomed. This has been fixed.</li>
             <li>Memory Input Icons, Global Variable Input Icons and
                 Block Contents Input Icons now work properly when the
                 panel has been zoomed larger or smaller.</li>
@@ -1015,8 +1012,6 @@ in those is
                 you could directly change the entry in the DecoderPro table to create
                 a duplicate. You can still edit the ID, but creating entries with
                 duplicate IDs are no longer allowed.</li>
-            <li>Fixed a bug introduced in JMRI 5.17.2 which would sometimes
-                cause DecoderPro to write incorrect output addresses to a DS64</li>
             <li>You can now change the board ID of e.g. DS64 and similar boards in DecoderPro
                 as mentioned on the Basic panel for those.</li>
           <li>Fix issues relating to the ActionPositionable and ActionPositionableByClass actions.</li>
