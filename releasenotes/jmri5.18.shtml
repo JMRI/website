@@ -654,6 +654,10 @@ in those is
                 lets you delete (i.e. permanently remove) all the entries in a selected Roster Group.</li>
             <li>Fixed a bug which would sometimes show empty tabs when it shouldn't.</li>
             <li>Added the Speed Profiling tool to the Actions menu.</li>
+            <li>Roster entries are to have unique IDs.  Due to a previous oversight,
+                you could directly change the entry in the DecoderPro table to create
+                a duplicate. You can still edit the ID, but creating entries with
+                duplicate IDs are no longer allowed.</li>
             <li>DecoderPro's locomotive files now track the
                 last-seen state of variable values.  This has
                 no effect right now, but may be useful information
@@ -1010,10 +1014,6 @@ in those is
             tab used by Actions and Expressions.
             See <a href="https://www.jmri.org/help/en/html/tools/logixng/reference/chapter7.shtml#listenRemoved">
             Removed Listen</a> for details.</li>
-            <li>Roster entries are to have unique IDs.  Due to a previous oversight,
-                you could directly change the entry in the DecoderPro table to create
-                a duplicate. You can still edit the ID, but creating entries with
-                duplicate IDs are no longer allowed.</li>
           <li>Fix issues relating to the ActionPositionable and ActionPositionableByClass actions.</li>
           <li>LogixNG formulas: comparing a decimal value with a whole
               number now gives the right answer. Before, 1.5 == 2 was true and
@@ -1151,6 +1151,10 @@ in those is
                 its repeats, their spread and the change from the first run.</li>
             <li>Protect against an error that can occur while loading
                 the roster if an entry has an unexpectedly missing sound label.</li>
+            <li>Roster entries are to have unique IDs.  Due to a previous oversight,
+                you could directly change the entry in the DecoderPro table to create
+                a duplicate. You can still edit the ID, but creating entries with
+                duplicate IDs are no longer allowed.</li>
             <li>Fixed some problems with selecting entries
                 when adding an entry to a roster group.</li>
             <li>Improved the button language when adding
