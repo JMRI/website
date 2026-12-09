@@ -52,15 +52,15 @@
 
 	<h1>Latest News</h1>
 	<dl>
-		<dt>Production release 5.16 available</dt>
+		<dt>Production release 5.18 available</dt>
 	    <dd>
-	    <p>On July 16, 2026 production release 5.16 was made available.</p>
+	    <p>On December 9, 2026 production release 5.18 was made available.</p>
 
 	    <p>
-	    Release 5.16 is the current "production" release, recommended
+	    Release 5.18 is the current "production" release, recommended
 	    for first-time users.
 	    Please see the
-	    <a href="../releasenotes/jmri5.16.shtml">release note</a>
+	    <a href="../releasenotes/jmri5.18.shtml">release note</a>
 	    for additional information.</p>
 
 	    <dt>Test release 5.17.7 is available</dt>
@@ -76,7 +76,7 @@
 	    please see the
 	    <a href="../releasenotes/jmri5.17.7.shtml">release note</a>.
 
-	    <a href="#prod-rel">Release 5.16</a> is the current "production" release, recommended
+	    <a href="#prod-rel">Release 5.18</a> is the current "production" release, recommended
 	    for first-time users.
 
 	    <dt>Test release 5.19.1 is available</dt>
@@ -94,14 +94,14 @@
 	    please see the
 	    <a href="../releasenotes/jmri5.19.1.shtml">release note</a>.
 
-	    <a href="#prod-rel">Release 5.16</a> is the current "production" release, recommended
+	    <a href="#prod-rel">Release 5.18</a> is the current "production" release, recommended
 	    for first-time users.
 
 	</dl>
 
   <div class="list">
     <a id="prod-rel"></a>
-    <h2>JMRI 5.16 - Production release</h2>
+    <h2>JMRI 5.18 - Production release</h2>
     <dl>
     <dt class="im"><img src="../images/ico-jmri.gif" alt="JMRI logo"></dt>
     <dd>
@@ -109,28 +109,28 @@
 <div class="wide">
 <ul>
 <li>OS X / macOS: <a
-	href="https://github.com/JMRI/JMRI/releases/download/v5.16/JMRI.5.16+R909e15189e.dmg">https://github.com/JMRI/JMRI/releases/download/v5.16/JMRI.5.16+R909e15189e.dmg</a><br/>
-  sha256: ca227f21aa7a8fc3460513b6aff8692055448c836af053b72642b5a2ff414078 </li>
+	href="https://github.com/JMRI/JMRI/releases/download/v5.18/JMRI.5.18+R8d00df2a97.dmg">https://github.com/JMRI/JMRI/releases/download/v5.18/JMRI.5.18+R8d00df2a97.dmg</a><br/>
+  sha256: aac3b87a2ece30f725038bc513f34f127122d09b9d5e2fbff6d58909f1ca3467 </li>
 
 <li>Windows: <a
-	href="https://github.com/JMRI/JMRI/releases/download/v5.16/JMRI.5.16+R909e15189e.exe">https://github.com/JMRI/JMRI/releases/download/v5.16/JMRI.5.16+R909e15189e.exe</a><br/>
-   sha256: 6274d4b2bd0a5c3714fd54b9f1146fa957a9d126dacecff63547410a39076a4b</li>
+	href="https://github.com/JMRI/JMRI/releases/download/v5.18/JMRI.5.18+R8d00df2a97.exe">https://github.com/JMRI/JMRI/releases/download/v5.18/JMRI.5.18+R8d00df2a97.exe</a><br/>
+   sha256: 9801b814864edb7e15f94a6d0b527128835c8083b04d11361dcf99c550b61da5</li>
 
 <li>Linux: <a
-	href="https://github.com/JMRI/JMRI/releases/download/v5.16/JMRI.5.16+R909e15189e.tgz">https://github.com/JMRI/JMRI/releases/download/v5.16/JMRI.5.16+R909e15189e.tgz</a><br/>
-   sha256: 934389791e36eb8c5fb1f3c0925b500c7f3ed9716ba1051154be1f38ef2da104</li>
+	href="https://github.com/JMRI/JMRI/releases/download/v5.18/JMRI.5.18+R8d00df2a97.tgz">https://github.com/JMRI/JMRI/releases/download/v5.18/JMRI.5.18+R8d00df2a97.tgz</a><br/>
+   sha256: 0adc19baa82c70e60bf38666b5af725b3b6d1fbd7db6217f02aba42317526353</li>
 </ul>
 </div>
 
     <strong>Notes:</strong>
     <ul>
         <li>For more information on the release contents, please see the
-            <a href="../releasenotes/jmri5.16.shtml">release note</a>.</li>
+            <a href="../releasenotes/jmri5.18.shtml">release note</a>.</li>
         <li>For instructions on using these files, please see the 
             <a href="../help/en/html/setup/index.shtml">setup and installation pages linked from the upper left of this page</a>.
         <li>These files can be used for either a new installation or updating an existing installation.
             For updating instructions, please see the 
-            <a href="../releasenotes/jmri5.16.shtml#update">release note</a>.</li>
+            <a href="../releasenotes/jmri5.18.shtml#update">release note</a>.</li>
         <li>This release requires at least Java 11 to work.
             Java 21 is recommended.
             (See <a href="http://jmri.org/java">our page on downloading and installing Java</a>)</li>
