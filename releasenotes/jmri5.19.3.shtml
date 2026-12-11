@@ -142,6 +142,19 @@ before installing this test release.
 See <a href="#update">instructions above</a>.
 
 <ul>
+    <li><span class="since">Since <a href="jmri5.19.2.shtml">JMRI 5.19.2</a></span>
+        Train tracking no longer places a train from a value a Block passed
+        along from a neighbour as it went occupied, since that value can be
+        another train's. Values set on a Block (by you, Dispatcher, a script or
+        a reporter) are used as before. To keep the old behaviour, check Tools
+        &gt; Train Tracking &gt; Place Trains from Values Blocks Pass
+        Along.</li>
+    <li><span class="since">Since <a href="jmri5.19.2.shtml">JMRI 5.19.2</a></span>
+        A turnout lock now holds on every system, not only on NCE: JMRI
+        refuses its own commands to move a locked turnout until it is unlocked,
+        and logs a warning naming what holds the lock. A Route, Logix, LogixNG
+        or script that locks a turnout and later moves it without unlocking it
+        first now leaves the turnout where it is.</li>
     <li><span class="since">Since <a href="jmri5.19.1.shtml">JMRI 5.19.1</a></span>
         <strong>Dispatcher: with "Place train name in allocated Blocks" on,
         the value of an allocated Block no longer holds the train it is
