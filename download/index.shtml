@@ -17,71 +17,30 @@
  <hr class="hide">
  <div id="mainContent">
     <h1>JMRI: Releases</h1>
-    <p>This page describes JMRI releases.  Briefly, we have three kinds:</p>
+    <p>There are three kinds of JMRI release. If you are not sure which one you want,
+    use the production release.</p>
     <ul>
-    <li>"<a href="#prod-rel">Production releases</a>" about twice a year.  These are the ones we recommend to general users.
-    <li>"<a href="#test-rel">Test releases</a>", usually <a href="https://github.com/JMRI/JMRI/milestones?direction=asc&sort=due_date&state=open">about monthly</a>.
-        These contain new features and changes that will eventually appear in the next production release.
-    <li>Development builds, which are created every few hours as the
-        developers update the code. You can
-        <a href="https://jmri.org/packages/">download one of these</a>
-        if you want quick access to some particular fix, but please note that they're
-        not fully tested. Test releases get more testing as part of the release process.
+    <li><a href="#prod-rel">Production releases</a> come out about twice a year.
+        They get the most testing. We recommend them for most people, and for
+        everyone who is new to JMRI.
+    <li><a href="#test-rel">Test releases</a> come out about once a month.
+        New features appear in them first, but they get less testing.
+    <li><a href="#dev-build">Development builds</a> are created automatically each time
+        new code is added. They are for early testing, and for people who want
+        to try a new feature or fix before it is in a release.
     </ul>
 
-    <p>For more information on the (intended) release schedule, see the
-    <a href="https://github.com/JMRI/JMRI/milestones?direction=asc&sort=due_date&state=open">current list of milestones</a>
-    and the
-    <a href="../help/en/html/doc/Technical/TechRoadMap.shtml">development roadmap</a>.</p>
-
-    <p>If you've never installed a version of this program before,
-    please read the installation guide (on the left) for your computer type and layout hardware.
-    They will show you how to install the things that are needed before the program will run.
-    These additional preliminary steps are one-time only and not necessary when updating.
-    If you've previously installed a working version of the program, you
-	only need to download and install one of the files
-	listed below to update.</p>
-
-    <p>Installation guides:
+    <p>If you have never installed JMRI before, please read the installation guide for
+    your computer first:
 	<a href="../install/WindowsNew.shtml">Windows</a>,
-	<a href="../install/macOS.shtml">macOS</a>,
-	<a href="../install/Linux.shtml">Linux</a>
+	<a href="../install/macOS.shtml">macOS</a> or
+	<a href="../install/Linux.shtml">Linux</a>.
+    It shows you what else you need to install, one time only, before JMRI will run.
+    If JMRI already works on your computer, you only need to download and install
+    one of the files below to update it.</p>
 
     <p>See also the page of
-        <a href="/help/en/html/hardware/index.shtml">layout connections</a>.
-
-	<h1>Latest News</h1>
-	<dl>
-		<dt>Production release 5.18 available</dt>
-	    <dd>
-	    <p>On December 9, 2026 production release 5.18 was made available.</p>
-
-	    <p>
-	    Release 5.18 is the current "production" release, recommended
-	    for first-time users.
-	    Please see the
-	    <a href="../releasenotes/jmri5.18.shtml">release note</a>
-	    for additional information.</p>
-
-	    <dt>Test release 5.19.2 is available</dt>
-	    <dd>
-	    <p>Test release 5.19.2 was made available on December 11, 2026.
-
-        <p>JMRI 5.19.2 is the second release of the next development series, containing the latest
-        and greatest JMRI updates.
-
-        <p>
-        The series is working toward the JMRI 5.20 production release, probably in July 2027.
-        <p>
-        For more
-	    information, including the links to download a copy,
-	    please see the
-	    <a href="../releasenotes/jmri5.19.2.shtml">release note</a>.
-
-	    <a href="#prod-rel">Release 5.18</a> is the current "production" release, recommended
-	    for first-time users.
-
-	</dl>
+        <a href="/help/en/html/hardware/index.shtml">layout connections</a>.</p>
 
   <div class="list">
     <a id="prod-rel"></a>
@@ -89,6 +48,9 @@
     <dl>
     <dt class="im"><img src="../images/ico-jmri.gif" alt="JMRI logo"></dt>
     <dd>
+        <p>Production release 5.18 was made available on December 9, 2026.
+        We recommend it for most people.</p>
+
         <a id="prod-download"></a><p class="dl">Download:</p>
 <div class="wide">
 <ul>
@@ -120,105 +82,106 @@
             (See <a href="http://jmri.org/java">our page on downloading and installing Java</a>)</li>
         <li>We recommend that you verify the downloaded files using the provided sha256 key.</li>
     </ul>
-    <p><br>
-    If you're looking to download Rodney Black's
-    <a href="http://cats4ctc.org"><!-- was http://home.comcast.net/~kb0oys/ --> CATS</a>
-    application, see the
-    <a href="http://cats4ctc.org"><!-- was http://home.comcast.net/~kb0oys/ --> CATS download page</a>.
-    </p>
 
 	<div style="clear: both"></div>
     </dd>
     </dl>
 
-    <h2>JMRI 4.26 - Production release for Java 8</h2>
-    <dl>
-    <dt class="im"><img src="../images/ico-jmri.gif" alt="JMRI logo"></dt>
-    <dd>
-
-	    <p>
-	    Release 4.26 is recommended for JMRI users with computers that can only
-	    run Java 8. Please see the
-	    <a href="../releasenotes/jmri4.26.shtml">release note</A> for download and install
-	    information.
-	    <p>Production release 4.26 was made available on December 22, 2021.</p>
-
-	<div style="clear: both"></div>
-    </dd>
-    </dl>
-
-    <h2>JMRI 3.10.1 - Production release for Java 1.6</h2>
-    <dl>
-    <dt class="im"><img src="../images/ico-jmri.gif" alt="JMRI logo"></dt>
-    <dd>
-
-	    <p>
-	    Release 3.10.1 is recommended for JMRI users with computers that can only
-	    run Java 1.6. Please see the
-	    <a href="../releasenotes/jmri3.10.1.shtml">release note</A> for download and install
-	    information.
-	    <p>Production release 3.10.1 was made available on January 11, 2015.</p>
-
-	<div style="clear: both"></div>
-    </dd>
-    </dl>
-
-    <h2>JMRI 2.14.1 - Production release for Java 1.5</h2>
-    <dl>
-    <dt class="im"><img src="../images/ico-jmri.gif" alt="JMRI logo"></dt>
-    <dd>
-
-	    <p>
-	    Release 2.14.1 is recommended for JMRI users with computers that can only
-	    run Java 1.5. Please see the
-	    <a href="../releasenotes/jmri2.14.1.shtml">release note</A> for download and install
-	    information.
-	    <p>Production release 2.14.1 was made available on July 15, 2012.</p>
-
-
-	<div style="clear: both"></div>
-    </dd>
-    </dl>
-
+    <!-- Test release section: comment this out when there is no current test release -->
     <a id="test-rel"></a>
-    <h2>JMRI - Test Releases</h2>
-    <p>As the program develops, we also produce test releases. You may
-	    want to try these, as new features will show up in them first. They
-	    are announced in the
-	    <a href="https://groups.io/g/jmriusers">JMRI users</a> Groups.io group.</p>
+    <h2>JMRI 5.19.2 - Test release</h2>
+    <dl>
+    <dt class="im"><img src="../images/ico-jmri.gif" alt="JMRI logo"></dt>
+    <dd>
+        <p>Test release 5.19.2 was made available on December 11, 2026.
+        It is the second release of the series that is working toward the
+        JMRI 5.20 production release, probably in July 2027.</p>
 
-    <p>
-        The most current test release is JMRI 5.19.2.  More information on it,
-        including the links to download a copy, can be found in the
-        <a href="../releasenotes/jmri5.19.2.shtml">release note</a>.
+        <p class="dl">Download:</p>
+        <ul>
+        <li><a href="../releasenotes/jmri5.19.2.shtml#download">Download JMRI 5.19.2</a>
+            (the links for macOS, Windows and Linux are in the release note)</li>
+        </ul>
 
-	<p>
-	   For more information on the rough development schedule, please see the
-	   <a href="../help/en/html/doc/Technical/TechRoadMap.shtml">JMRI road map</a>
-	   (which is only occasionally updated).</p>
+        <p>Test releases come out
+        <a href="https://github.com/JMRI/JMRI/milestones?direction=asc&amp;sort=due_date&amp;state=open">about once a month</a>,
+        and are announced in the
+        <a href="https://groups.io/g/jmriusers">JMRI users</a> Groups.io group.
+        For the rough development schedule, please see the
+        <a href="../help/en/html/doc/Technical/TechRoadMap.shtml">JMRI road map</a>
+        (which is only occasionally updated).</p>
 
-<h2>Related Items</h2>
-<dl>
+	<div style="clear: both"></div>
+    </dd>
+    </dl>
+    <!-- end of test release section -->
 
-	<dt class="im">
-        <a href="https://www.jmri.org/java/index.shtml" target="_blank"><img src="https://download.oracle.com/technetwork/java/get-java/getjavasoftware-88x31.png" alt="Get Java Software"/></a>
-        <dt><a href="https://www.jmri.org/java/index.shtml">Java</a></dt>
-	<dd>
-	    <p>[<a href="https://www.jmri.org/java/index.shtml">How to install Java</a>]</p>
-	</dd>
+    <a id="dev-build"></a>
+    <h2>Development builds</h2>
+    <dl>
+    <dt class="im"><img src="../images/ico-jmri.gif" alt="JMRI logo"></dt>
+    <dd>
+        <p>A development build is created automatically each time new code is added.
+        Development builds are for early testing, and for people who want to try
+        a new feature or fix before it is in a release.
+        They get less testing than releases, so expect some rough edges:
+        new features can be unfinished, and there can be new problems.</p>
 
-	<dt class="im">
-	<a href="http://cats4ctc.org">
-	<img src="../images/CATS.png" alt="CATS"></a></dt>
-	<dt><a href="http://cats4ctc.org">CATS</a></dt>
-	<dd>
-	    <p>The Crandic Automated Traffic System (CATS)
-	    is a JMRI-based application by Rodney Black for
-	    controlling and operating a model railroad. There's
-	    more information on the
-	    <a href="http://cats4ctc.org"><!-- was http://home.comcast.net/~kb0oys/ --> CATS website</a>.
-	    </p>
-	</dd>
+        <p>Before you install one, please
+        <a href="../help/en/html/setup/SingleStepUpgrade.shtml#backup">make a backup of your JMRI files</a>.
+        If you find a problem, tell us in the
+        <a href="https://groups.io/g/jmriusers">JMRI users</a> Groups.io group,
+        and include the version from <strong>Help &rArr; About</strong>.</p>
+
+        <p class="dl">Download:</p>
+        <ul>
+        <li><a href="https://jmri.org/packages-github/master/">Download the latest development build</a></li>
+        </ul>
+
+        <p>Choose the file for your computer: the file that ends in <code>.dmg</code> for macOS,
+        <code>.exe</code> for Windows, or <code>.tgz</code> for Linux.</p>
+
+	<div style="clear: both"></div>
+    </dd>
+    </dl>
+
+    <a id="older-rel"></a>
+    <h2>Older production releases</h2>
+    <dl>
+    <dt class="im"><img src="../images/ico-jmri.gif" alt="JMRI logo"></dt>
+    <dd>
+        <p>These older production releases are for computers that cannot run Java 11.
+        The release note for each one has the download links and install information.</p>
+        <!-- When a new production release comes out, add the one it replaces at the top of this list. -->
+        <ul>
+        <li><a href="../releasenotes/jmri4.26.shtml">JMRI 4.26</a>: for Java 8, released December 22, 2021</li>
+        <li><a href="../releasenotes/jmri3.10.1.shtml">JMRI 3.10.1</a>: for Java 1.6, released January 11, 2015</li>
+        <li><a href="../releasenotes/jmri2.14.1.shtml">JMRI 2.14.1</a>: for Java 1.5, released July 15, 2012</li>
+        </ul>
+        <p>For other old releases, see the <a href="older.shtml">older releases</a> page.</p>
+	<div style="clear: both"></div>
+    </dd>
+    </dl>
+
+    <h2>Related Items</h2>
+    <dl>
+    <dt class="im"><a href="../java/index.shtml"><img src="../images/ico-java.svg" width="40" height="40" alt="Java"></a></dt>
+    <dd>
+        <p><strong><a href="../java/index.shtml">Java</a></strong>:
+        JMRI needs Java to run. See our page on
+        <a href="../java/index.shtml">how to install Java</a>.</p>
+	<div style="clear: both"></div>
+    </dd>
+
+    <dt class="im"><a href="https://cats4ctc.wikidot.com/"><img src="../images/CATS.png" alt="CATS"></a></dt>
+    <dd>
+        <p><strong><a href="https://cats4ctc.wikidot.com/">CATS</a></strong>:
+        The Crandic Automated Traffic System (CATS) is a separate application
+        by Rodney Black for controlling and operating a model railroad.
+        It uses JMRI to talk to the layout hardware.
+        There is more information on the <a href="https://cats4ctc.wikidot.com/">CATS website</a>.</p>
+	<div style="clear: both"></div>
+    </dd>
 
     </dl>
     </div> <!-- closes .list -->

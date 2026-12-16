@@ -687,6 +687,9 @@ hr {
     .list dd {
     	margin: 0 0 0 10em;
     }
+    .list dl dd { /* .list dl dd: the .list dd rule below wins over .list dd here */
+    	padding-left: 4.7em; /* 2em margin + 4.7em = 6.7em, past the 6em icon column, so all text lines up */
+    }
 }
 
 /*Base Mobile Layout*/
@@ -1001,6 +1004,9 @@ hr {
 	margin: 0 0 0 2em; /*mobile first */
 	padding: 1px 0 0.4em 0.7em;
 	border-bottom: solid 1px LightSlateGray;
+}
+.list dd:last-child {
+	border-bottom: none; /* the next heading has its own line */
 }
 .list dd p, .list dd ul {
 	margin-top: 0.2em;
