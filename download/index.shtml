@@ -26,7 +26,8 @@
     <li><a href="#test-rel">Test releases</a> come out about once a month.
         New features appear in them first, but they get less testing.
     <li><a href="#dev-build">Development builds</a> are created automatically each time
-        new code is added. Use one only if you need a fix that is not in a release yet.
+        new code is added. They are for early testing, and for people who want
+        to try a new feature or fix before it is in a release.
     </ul>
 
     <p>If you have never installed JMRI before, please read the installation guide for
@@ -121,8 +122,9 @@
     <dt class="im"><img src="../images/ico-jmri.gif" alt="JMRI logo"></dt>
     <dd>
         <p>A development build is created automatically each time new code is added.
-        Use one if you need quick access to a particular fix that is not in a release yet.
-        Development builds get less testing than releases, so expect some rough edges:
+        Development builds are for early testing, and for people who want to try
+        a new feature or fix before it is in a release.
+        They get less testing than releases, so expect some rough edges:
         new features can be unfinished, and there can be new problems.</p>
 
         <p>Before you install one, please
@@ -143,51 +145,20 @@
     </dd>
     </dl>
 
-    <h2>JMRI 4.26 - Production release for Java 8</h2>
+    <a id="older-rel"></a>
+    <h2>Older production releases</h2>
     <dl>
     <dt class="im"><img src="../images/ico-jmri.gif" alt="JMRI logo"></dt>
     <dd>
-
-	    <p>
-	    Release 4.26 is recommended for JMRI users with computers that can only
-	    run Java 8. Please see the
-	    <a href="../releasenotes/jmri4.26.shtml">release note</A> for download and install
-	    information.
-	    <p>Production release 4.26 was made available on December 22, 2021.</p>
-
-	<div style="clear: both"></div>
-    </dd>
-    </dl>
-
-    <h2>JMRI 3.10.1 - Production release for Java 1.6</h2>
-    <dl>
-    <dt class="im"><img src="../images/ico-jmri.gif" alt="JMRI logo"></dt>
-    <dd>
-
-	    <p>
-	    Release 3.10.1 is recommended for JMRI users with computers that can only
-	    run Java 1.6. Please see the
-	    <a href="../releasenotes/jmri3.10.1.shtml">release note</A> for download and install
-	    information.
-	    <p>Production release 3.10.1 was made available on January 11, 2015.</p>
-
-	<div style="clear: both"></div>
-    </dd>
-    </dl>
-
-    <h2>JMRI 2.14.1 - Production release for Java 1.5</h2>
-    <dl>
-    <dt class="im"><img src="../images/ico-jmri.gif" alt="JMRI logo"></dt>
-    <dd>
-
-	    <p>
-	    Release 2.14.1 is recommended for JMRI users with computers that can only
-	    run Java 1.5. Please see the
-	    <a href="../releasenotes/jmri2.14.1.shtml">release note</A> for download and install
-	    information.
-	    <p>Production release 2.14.1 was made available on July 15, 2012.</p>
-
-
+        <p>These older production releases are for computers that cannot run Java 11.
+        The release note for each one has the download links and install information.</p>
+        <!-- When a new production release comes out, add the one it replaces at the top of this list. -->
+        <ul>
+        <li><a href="../releasenotes/jmri4.26.shtml">JMRI 4.26</a>: for Java 8, released December 22, 2021</li>
+        <li><a href="../releasenotes/jmri3.10.1.shtml">JMRI 3.10.1</a>: for Java 1.6, released January 11, 2015</li>
+        <li><a href="../releasenotes/jmri2.14.1.shtml">JMRI 2.14.1</a>: for Java 1.5, released July 15, 2012</li>
+        </ul>
+        <p>For other old releases, see the <a href="older.shtml">older releases</a> page.</p>
 	<div style="clear: both"></div>
     </dd>
     </dl>
