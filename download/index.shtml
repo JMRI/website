@@ -133,10 +133,12 @@
         <a href="https://groups.io/g/jmriusers">JMRI users</a> Groups.io group,
         and include the version from <strong>Help &rArr; About</strong>.</p>
 
-        <p class="dl">Download:</p>
-        <ul>
-        <li><a href="https://jmri.org/packages-github/master/">Download the latest development build</a></li>
-        </ul>
+        <div style="margin: 1em 0; overflow-wrap: anywhere">
+        <p class="dl">Download the latest development build:</p>
+        <!-- installers-upload.yml in JMRI/JMRI generates this list with each build.
+             Its markup must fit this page. The fallback shows if the file is missing. -->
+        <!--#include virtual="/packages-github/master/latest-dev-build-links.html" onerror="/download/latest-dev-build-fallback.html" -->
+        </div>
 
         <p>Choose the file for your computer: the file that ends in <code>.dmg</code> for macOS,
         <code>.exe</code> for Windows, or <code>.tgz</code> for Linux.</p>
