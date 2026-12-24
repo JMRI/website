@@ -142,6 +142,17 @@ before installing this test release.
 See <a href="#update">instructions above</a>.
 
 <ul>
+    <li><span class="since">Since <a href="jmri5.19.3.shtml">JMRI 5.19.3</a></span>
+        <strong>Dispatcher: the turnouts of a Section allocated to a train are
+        now locked until the Section is released.</strong>
+        A panel, a Route, a Logix, a LogixNG or a script can no longer change
+        a turnout the train needs there: the command is refused, and the log
+        says which train holds the turnout. One changed from outside JMRI,
+        such as by a cab or a push button, is set back at once. If something
+        on your layout has to change turnouts in allocated Sections, uncheck
+        Hold Turnouts in Allocated Sections in Dispatcher's Options. See the
+        Dispatcher section of the release notes.
+    </li>
     <li><span class="since">Since <a href="jmri5.19.2.shtml">JMRI 5.19.2</a></span>
         Train tracking no longer places a train from a value a Block passed
         along from a neighbour as it went occupied, since that value can be

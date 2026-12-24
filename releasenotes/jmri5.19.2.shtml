@@ -108,16 +108,21 @@ that can arise from skipping these versions.
 
 <a id="problems" name="problems"></a>
 <h3>New problems with this release</h3>
+
 <ul>
-    <li>None yet</li>
+    <li>Occasionally, a JMRI application may hang at startup.  The work-around is to 
+        kill it using your computer's usual method, and then launch the application again.  The second 
+        time typically works.  If this is happening enough to be a problem, 
+        the recommended fix is to update to JMRI 5.19.3, see below.</li>
+    <li>There is a problem adding an attribute in a decoder's Media tab.
+        If you want to add user-defined attributes, please update to JMRI 5.19.3
+        which contains the fix.
 </ul>
-<!--
-If any of those affect you, please either
-wait for
-<a href="jmri5.19.3.shtml">JMRI 5.19.3</a>, due out shortly after this one,
-or (once there's a fix for the problem) pick up a
-<a href="https://jmri.org/packages-github/master/">JMRI development build installer</a>.</p>
- -->
+
+If either of these affects you, please 
+download and install
+<a href="jmri5.19.3.shtml">JMRI 5.19.3</a> which contains fixes for both.
+
 
 <a id="warnings" name="warnings"></a>
 <h3>New warnings for this release:</h3>
