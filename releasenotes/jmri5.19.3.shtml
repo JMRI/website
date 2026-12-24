@@ -439,6 +439,25 @@ The <a href="https://github.com/JMRI/JMRI/issues?utf8=✓&q=milestone%3A5.19.3+i
                 longer fails with an error, leaving the entry unsaved.</li>
         </ul>
 
+   <h3>Simulated Trains</h3>
+        <a id="SimT" name="SimT"></a>
+        <ul>
+            <li>Simulated trains: a train on a turntable's bridge keeps facing the same end of it
+                while it turns, so it may have to change direction to leave by the ray it was turned
+                to, as on a real turntable. It can also run onto the bridge from the ray straight
+                across from the selected one.</li>
+            <li>Simulated trains: Place Simulated Train, with Also tell train tracking it is here
+                ticked, gives train tracking the train's length and how it is detected, as well as
+                where it is.</li>
+            <li>Simulated trains: a loco's decoder now takes the CVs written to it on the main while
+                its train is placed (CV3, CV4, CV19, CV23 and CV24), as a real decoder does. A
+                consist made in the Consist Tool while trains run is followed, whichever connection
+                makes it: the locos follow the consist address, and their own address again once
+                taken out.</li>
+            <li>Simulated Trains: A simulated loco put in a consist on a LocoNet Simulator no longer
+                sometimes ignores the consist's speed.</li>
+        </ul>
+
     <h3>Throttle</h3>
         <a id="throttle" name="throttle"></a>
         <ul>
@@ -450,6 +469,7 @@ The <a href="https://github.com/JMRI/JMRI/issues?utf8=✓&q=milestone%3A5.19.3+i
         </ul>
 
     <h3>Train Tracking</h3>
+        <a id="tracking" name="tracking"></a>
         <ul>
             <li>Tools &gt; Train Tracking &gt; Set-up Checks now also reports a
                 Block and an OBlock that look like the same track but have different sensors or
@@ -628,18 +648,15 @@ The <a href="https://github.com/JMRI/JMRI/issues?utf8=✓&q=milestone%3A5.19.3+i
                 the end of the installation.</li>
             <li>On Windows, the messages about a missing or old Java version are clearer, and they
                 show where to get help to install Java.</li>
-            <li>Simulated trains: a train on a turntable's bridge keeps facing the same end of it
-                while it turns, so it may have to change direction to leave by the ray it was turned
-                to, as on a real turntable. It can also run onto the bridge from the ray straight
-                across from the selected one.</li>
-            <li>Simulated trains: Place Simulated Train, with Also tell train tracking it is here
-                ticked, gives train tracking the train's length and how it is detected, as well as
-                where it is.</li>
-            <li>Simulated trains: a loco's decoder now takes the CVs written to it on the main while
-                its train is placed (CV3, CV4, CV19, CV23 and CV24), as a real decoder does. A
-                consist made in the Consist Tool while trains run is followed, whichever connection
-                makes it: the locos follow the consist address, and their own address again once
-                taken out.</li>
+            <li>Speedometer: After speed matching, a loco's momentum (CV 3 and CV 4) is put back to
+                the values it had. It was left at 0.</li>
+        </ul>
+
+    <h3>Developer Notes</h3>
+        <a id="Dev" name="Dev"></a>
+        <ul>
+            <li>Installers: a PR's /build-installers build is also put on jmri.org, for testers
+                without a GitHub account, and removed 14 days after the PR's last build.</li>
             <li>API: new <code>jmri.BlockHolders</code>, which says what holds the track of a Block,
                 and <code>jmri.implementation.TrainHoldsBlockAhead</code>.</li>
             <li>API: <code>jmri.BlockPower</code> says whether a Block's track is powered, unpowered
@@ -659,12 +676,6 @@ The <a href="https://github.com/JMRI/JMRI/issues?utf8=✓&q=milestone%3A5.19.3+i
                 each set a speed limit on a locomotive, the lowest applying at once to running
                 locos.</li>
             <li>API: new <code>jmri.jmrit.roster.FunctionRole</code>.</li>
-            <li>Installers: a PR's /build-installers build is also put on jmri.org, for testers
-                without a GitHub account, and removed 14 days after the PR's last build.</li>
-            <li>Speedometer: After speed matching, a loco's momentum (CV 3 and CV 4) is put back to
-                the values it had. It was left at 0.</li>
-            <li>Simulated Trains: A simulated loco put in a consist on a LocoNet Simulator no longer
-                sometimes ignores the consist's speed.</li>
             <li>API: <code>TrainTrackingAdvice.getProfileDrift</code>, <code>setProfileDrift</code>
                 (a script can change the 10%).</li>
             <li>API: <code>DecoderMomentumUnits.secondsPerUnitAsDouble</code>,
