@@ -449,6 +449,73 @@ The <a href="https://github.com/JMRI/JMRI/issues?utf8=✓&q=milestone%3A5.19.3+i
             <li>Fixed an issue where after a drag'n drop of a throttle frame from one column to another inside the throttle list window, the controlled throttle for that window was not updated correctly.</li>
         </ul>
 
+    <h3>Train Tracking</li>
+            <li>Tools &gt; Train Tracking &gt; Set-up Checks now also reports a
+                Block and an OBlock that look like the same track but have different sensors or
+                lengths, a Block or OBlock speed the signal speed table doesn't know, and a signal
+                mast that Signal Mast Logic can't find on a Layout Editor panel's track.</li>
+            <li>Set-up Checks can hide findings: select them and press Hide. They
+                stay hidden in later sessions until what they say changes. Show Hidden (n) lists
+                them, greyed, and Show Again shows them as before.</li>
+            <li>A train that runs out of a Block onto track that isn't a Block, such
+                as a fiddle yard with no detection, is now taken as having left detected track, not
+                warned about as stalled and then lost. Train tracking finds such places from Layout
+                Editor panels; Edit Block's new Trains Can Leave onto Undetected Track setting
+                corrects them. It allows for a detector that reports late on the next Block, and a
+                train seen there soon after is put back. When the Block next shows occupied with no
+                train to explain it, the Block dialog offers the train that left there first.</li>
+            <li>Trains are followed again when train tracking starts before the
+                panel file loads, as it does when Layout Editor's Show Trains from Train Tracking is
+                on at start-up.</li>
+            <li>A train detected only in places, such as Head and Tail, or whose
+                detection has never been set, such as one driven only from a throttle, is no longer
+                marked estimated while only its undetected middle is over a Block, as when it
+                crosses a Block shorter than the gap between its detected parts.</li>
+            <li>Train tracking no longer loses a train when the points behind it are set for the
+                next train before JMRI has handled its move into the next Block, as Dispatcher does
+                on a busy or slow computer. The train is followed by the way the points lay when it
+                got there.</li>
+            <li>Train tracking recordings (Tools &gt; Train Tracking &gt; Diagnostics) now hold the
+                state when they started, the trains placed, and turnout, reporter and power changes,
+                and time each Block sensor change when it was received. A replay in a profile whose
+                connections are all simulators uses the panel file's own sensors and turnouts, so a
+                layout's panel file can be used unchanged. Preferences &gt; Train Tracking can
+                record every session (off unless chosen), keeping the 10 most recent.</li>
+            <li>Train tracking's measurements (Tools &gt; Train Tracking &gt; Measurements) are kept
+                from one session to the next, in traintracking/measurements.json in the profile's
+                user files, written when JMRI stops; a figure is dropped when its Block's sensor
+                changes. A crossing or holding time is no longer measured from a time train tracking
+                only worked out later.</li>
+            <li>A Block's sensor changed in its Edit Block window, or from a Layout
+                Editor panel, is now followed straight away, not only after JMRI is restarted.</li>
+            <li>Train tracking and simulated trains read a decoder's momentum (CV 3 and CV 4) in its
+                maker's units: 0.896 s per unit as NMRA S-9.2.2 says, 0.25 s for ESU's V4 and 5
+                decoders, 0.9 s for ZIMO's, 1 s for Doehler &amp; Haass train decoders and 0.5 s for
+                Massoth eMOTION decoders.</li>
+            <li>A train that backs out of a single Block keeps its front; its front
+                and rear were swapped.</li>
+            <li>A train already running when train tracking first learns of it has
+                an estimated position straight away, not only once its speed next changes.</li>
+            <li>A train stopped by the track in a braking section, such as by ABC at
+                a signal at danger, is no longer reported stalled, if its lead loco's roster entry
+                has the attribute ObeysBrakingSections = yes. On the Edit Block window a braking
+                section can name the signal mast that clears it.</li>
+            <li>Where a train is within its Block is now worked out from the speed
+                it has been measured to run at, once that is known, in place of its speed profile's,
+                and allows for the delay measured for the Block's detector.</li>
+            <li>With Tools &gt; Train Tracking &gt; Hold Blocks a Train May Still Be
+                In (off unless checked), a Block that part of a train may still be in, though its
+                detection shows it empty, is held by that train, and the Block dialog says so and
+                why. Dispatcher, Warrants and Entry/Exit don't keep off such Blocks yet.</li>
+            <li>When the detection of the Block a train's front is in drops out
+                while its rear is still in the Block behind, the train is kept there, and is no
+                longer taken to have left the Block and entered it again.</li>
+            <li>JMRI no longer reads each tracked loco's roster file every second.
+                Dispatcher users had this in 5.19.2, as Dispatcher's trains are tracked.</li>
+            <li>Tools &gt; Train Tracking &gt; Advice now lists a train that runs
+                more than 10% faster, or slower, than its lead loco's speed profile gives, wherever
+                it has been compared. Profile the loco again.</li>
+    
     <h3>Turnouts, Lights, Sensors and other elements</h3>
         <a id="TLae" name="TLae"></a>
         <ul>
@@ -557,42 +624,6 @@ The <a href="https://github.com/JMRI/JMRI/issues?utf8=✓&q=milestone%3A5.19.3+i
                 the end of the installation.</li>
             <li>On Windows, the messages about a missing or old Java version are clearer, and they
                 show where to get help to install Java.</li>
-            <li>Train tracking: Tools &gt; Train Tracking &gt; Set-up Checks now also reports a
-                Block and an OBlock that look like the same track but have different sensors or
-                lengths, a Block or OBlock speed the signal speed table doesn't know, and a signal
-                mast that Signal Mast Logic can't find on a Layout Editor panel's track.</li>
-            <li>Train tracking: Set-up Checks can hide findings: select them and press Hide. They
-                stay hidden in later sessions until what they say changes. Show Hidden (n) lists
-                them, greyed, and Show Again shows them as before.</li>
-            <li>Train tracking: a train that runs out of a Block onto track that isn't a Block, such
-                as a fiddle yard with no detection, is now taken as having left detected track, not
-                warned about as stalled and then lost. Train tracking finds such places from Layout
-                Editor panels; Edit Block's new Trains Can Leave onto Undetected Track setting
-                corrects them. It allows for a detector that reports late on the next Block, and a
-                train seen there soon after is put back. When the Block next shows occupied with no
-                train to explain it, the Block dialog offers the train that left there first.</li>
-            <li>Train tracking: trains are followed again when train tracking starts before the
-                panel file loads, as it does when Layout Editor's Show Trains from Train Tracking is
-                on at start-up.</li>
-            <li>Train tracking: a train detected only in places, such as Head and Tail, or whose
-                detection has never been set, such as one driven only from a throttle, is no longer
-                marked estimated while only its undetected middle is over a Block, as when it
-                crosses a Block shorter than the gap between its detected parts.</li>
-            <li>Train tracking no longer loses a train when the points behind it are set for the
-                next train before JMRI has handled its move into the next Block, as Dispatcher does
-                on a busy or slow computer. The train is followed by the way the points lay when it
-                got there.</li>
-            <li>Train tracking recordings (Tools &gt; Train Tracking &gt; Diagnostics) now hold the
-                state when they started, the trains placed, and turnout, reporter and power changes,
-                and time each Block sensor change when it was received. A replay in a profile whose
-                connections are all simulators uses the panel file's own sensors and turnouts, so a
-                layout's panel file can be used unchanged. Preferences &gt; Train Tracking can
-                record every session (off unless chosen), keeping the 10 most recent.</li>
-            <li>Train tracking's measurements (Tools &gt; Train Tracking &gt; Measurements) are kept
-                from one session to the next, in traintracking/measurements.json in the profile's
-                user files, written when JMRI stops; a figure is dropped when its Block's sensor
-                changes. A crossing or holding time is no longer measured from a time train tracking
-                only worked out later.</li>
             <li>Simulated trains: a train on a turntable's bridge keeps facing the same end of it
                 while it turns, so it may have to change direction to leave by the ray it was turned
                 to, as on a real turntable. It can also run onto the bridge from the ray straight
@@ -605,30 +636,6 @@ The <a href="https://github.com/JMRI/JMRI/issues?utf8=✓&q=milestone%3A5.19.3+i
                 consist made in the Consist Tool while trains run is followed, whichever connection
                 makes it: the locos follow the consist address, and their own address again once
                 taken out.</li>
-            <li>Train tracking: A Block's sensor changed in its Edit Block window, or from a Layout
-                Editor panel, is now followed straight away, not only after JMRI is restarted.</li>
-            <li>Train tracking and simulated trains read a decoder's momentum (CV 3 and CV 4) in its
-                maker's units: 0.896 s per unit as NMRA S-9.2.2 says, 0.25 s for ESU's V4 and 5
-                decoders, 0.9 s for ZIMO's, 1 s for Doehler &amp; Haass train decoders and 0.5 s for
-                Massoth eMOTION decoders.</li>
-            <li>Train tracking: A train that backs out of a single Block keeps its front; its front
-                and rear were swapped.</li>
-            <li>Train tracking: A train already running when train tracking first learns of it has
-                an estimated position straight away, not only once its speed next changes.</li>
-            <li>Train tracking: A train stopped by the track in a braking section, such as by ABC at
-                a signal at danger, is no longer reported stalled, if its lead loco's roster entry
-                has the attribute ObeysBrakingSections = yes. On the Edit Block window a braking
-                section can name the signal mast that clears it.</li>
-            <li>Train tracking: Where a train is within its Block is now worked out from the speed
-                it has been measured to run at, once that is known, in place of its speed profile's,
-                and allows for the delay measured for the Block's detector.</li>
-            <li>Train tracking: With Tools &gt; Train Tracking &gt; Hold Blocks a Train May Still Be
-                In (off unless checked), a Block that part of a train may still be in, though its
-                detection shows it empty, is held by that train, and the Block dialog says so and
-                why. Dispatcher, Warrants and Entry/Exit don't keep off such Blocks yet.</li>
-            <li>Train tracking: When the detection of the Block a train's front is in drops out
-                while its rear is still in the Block behind, the train is kept there, and is no
-                longer taken to have left the Block and entered it again.</li>
             <li>API: new <code>jmri.BlockHolders</code>, which says what holds the track of a Block,
                 and <code>jmri.implementation.TrainHoldsBlockAhead</code>.</li>
             <li>API: <code>jmri.BlockPower</code> says whether a Block's track is powered, unpowered
@@ -652,11 +659,6 @@ The <a href="https://github.com/JMRI/JMRI/issues?utf8=✓&q=milestone%3A5.19.3+i
                 without a GitHub account, and removed 14 days after the PR's last build.</li>
             <li>Speedometer: After speed matching, a loco's momentum (CV 3 and CV 4) is put back to
                 the values it had. It was left at 0.</li>
-            <li>Train tracking: JMRI no longer reads each tracked loco's roster file every second.
-                Dispatcher users had this in 5.19.2, as Dispatcher's trains are tracked.</li>
-            <li>Train tracking: Tools &gt; Train Tracking &gt; Advice now lists a train that runs
-                more than 10% faster, or slower, than its lead loco's speed profile gives, wherever
-                it has been compared. Profile the loco again.</li>
             <li>Simulated Trains: A simulated loco put in a consist on a LocoNet Simulator no longer
                 sometimes ignores the consist's speed.</li>
             <li>API: <code>TrainTrackingAdvice.getProfileDrift</code>, <code>setProfileDrift</code>
