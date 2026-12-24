@@ -622,6 +622,8 @@ The <a href="https://github.com/JMRI/JMRI/issues?utf8=✓&q=milestone%3A5.19.3+i
     <h3>Miscellaneous</h3>
         <a id="Misc" name="Misc"></a>
         <ul>
+            <li>The Windows installer is now signed, so there should no longer be
+                messages about an untrusted file when you download it.</li>
             <li>Fixed a problem that sometimes made the Windows installer close without a message at
                 the end of the installation.</li>
             <li>On Windows, the messages about a missing or old Java version are clearer, and they
