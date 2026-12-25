@@ -26,7 +26,7 @@
     <p>From: Bob Jacobsen</p>
     <p>Subject: Test Release 5.19.3 of JMRI/DecoderPro is available for download.</p>
 
-<!-- 
+<!--
 <p><b>This is a draft release note only; the download links do not yet work</b></p>
  -->
 
@@ -46,7 +46,7 @@ We expect this series to result in the next JMRI  production release in December
 (See the <a href="https://github.com/JMRI/JMRI/milestones?direction=asc&sort=due_date&state=open"><em>tentative</em> release schedule</a>)
 </p>
 
-<!-- 
+<!--
 <P>We are getting close to the next production release, so we would particularly
 appreciate your testing of this release to make sure it works for you. That way,
 if you find new problems, we can try to fix them before the production release.</P>
@@ -109,7 +109,11 @@ that can arise from skipping these versions.
 <a id="problems" name="problems"></a>
 <h3>New problems with this release</h3>
 <ul>
-    <li>None yet</li>
+    <li><strong>Dispatcher Options</strong>: Saving changes to Dispatcher Options adds an option
+    which causes a failure when trying to create a New Train or open the main Dispatcher window.
+    For details, see the JMRI User Group posting at
+    <a href="https://groups.io/g/jmriusers/topic/dispatcher_options_issue_with/122936935">
+    Dispatcher Options issue with the JMRI 5.19.3 test release</a>.</li>
 </ul>
 <!--
 If any of those affect you, please either
@@ -139,7 +143,7 @@ or (once there's a fix for the problem) pick up a
 
 <h3>Older warnings</h3>
 
-See the <a href="jmri5.18.shtml#warnings">JMRI 5.18 release note</a> 
+See the <a href="jmri5.18.shtml#warnings">JMRI 5.18 release note</a>
 for more warnings predating the 5.18 development series,
 including pointers to various migration issues.
 These may be relevant to you if you're updating from an earlier version;
@@ -172,14 +176,14 @@ See <a href="#update">instructions above</a>.
         <code>getDisplayValue()</code>; for only the train the Block is
         allocated to, <code>getAllocatedValue()</code>. Dispatcher logs a
         note the first time this applies in a session. With the option off,
-        nothing changes. 
-        See the 
+        nothing changes.
+        See the
         <a href="jmri5.19.1.shtml#Dispatcher">Dispatcher section of the 5.19.1 release notes</a>.
     </li>
     <li><span class="since">Since <a href="jmri4.99.1.shtml">JMRI 4.99.1</a></span>
-        If you're using a Firefox web browser and opening JMRI 
+        If you're using a Firefox web browser and opening JMRI
         help files locally (not over the web), a Firefox bug
-        can sometimes cause it to enter a loop.  There's a 
+        can sometimes cause it to enter a loop.  There's a
         workaround in
         <a href="https://groups.io/g/jmriusers/message/239205">this JMRIusers post</a>.
     </li>
@@ -203,16 +207,16 @@ See <a href="#update">instructions above</a>.
    sha256: 116723dcfba3ee640ac0aca37b65e4ceb8f07a4a2c356f233b34c7ab7fb124a3</li>
 </ul>
 </div>
-These files are located in the 
+These files are located in the
 <a href="https://github.com/JMRI/JMRI/releases/tag/v5.19.3">JMRI 5.19.3 GitHub release</a>.
 
-<!-- 
+<!--
 <p>A Docker container can be obtained from
    <a href="https://hub.docker.com/r/jsa1987/jmri-docker">https://hub.docker.com/r/jsa1987/jmri-docker</a>.
  -->
 
-<!-- 
-During development leading to the actual release, you can download a 
+<!--
+During development leading to the actual release, you can download a
 <a href="https://jmri.org/packages-github/master/">development build installer</a>.
 These are development files, and might not be working at any particular time.</p>
  -->
@@ -537,7 +541,7 @@ The <a href="https://github.com/JMRI/JMRI/issues?utf8=✓&q=milestone%3A5.19.3+i
                 more than 10% faster, or slower, than its lead loco's speed profile gives, wherever
                 it has been compared. Profile the loco again.</li>
         </ul>
-    
+
     <h3>Turnouts, Lights, Sensors and other elements</h3>
         <a id="TLae" name="TLae"></a>
         <ul>
@@ -573,11 +577,11 @@ The <a href="https://github.com/JMRI/JMRI/issues?utf8=✓&q=milestone%3A5.19.3+i
         <a id="server" name="server"></a>
         <ul>
             <li>The hidden status of text labels is now reflected on web clients</li>
-            <li>JMRI's web server now instructs the web clients to check 
-                their cached versions of CSS and JavaScript files.  
-                This avoids the need to manually refresh web browser caches 
+            <li>JMRI's web server now instructs the web clients to check
+                their cached versions of CSS and JavaScript files.
+                This avoids the need to manually refresh web browser caches
                 when JMRI's web support is updated.</li>
-            <li>Layout Editor turnouts and end bumpers are now drawn in the 
+            <li>Layout Editor turnouts and end bumpers are now drawn in the
                 web client in the same proportions as on the Layout Editor panel.</li>
             <li>JSON server: in the JSON schemas for sensors, turnouts,
                 memories, blocks and the other named items, messages from a
